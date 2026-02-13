@@ -2,6 +2,9 @@
 
 Bienvenidos a la página oficial de **CodeByte**. Somos una organización dedicada a la creación de soluciones digitales de alto impacto para el sector tecnológico.
 
+<img width="455" height="364" alt="Screenshot 2026-02-13 at 5 42 51 p m" src="https://github.com/user-attachments/assets/50601967-f116-474c-a3b8-55074956898a" />
+
+
 ---
 
 ## 🎯 Misión
