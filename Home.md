@@ -7,10 +7,10 @@ Bienvenidos a la página oficial de **CodeBytes**. Somos una organización dedic
 ---
 
 ## 🎯 Misión
-Ofrecer soluciones digitales **organizadas, escalables, eficientes y personalizables** a problemas del siglo XXI, dirigidas a empresas con un alto nivel tecnológico.
+Somos **codeBytes** y ofrecemos soluciones digitales **organizadas, escalables, eficientes y personalizables** a problemas del siglo XXI, dirigidas a empresas con un alto nivel tecnológico.
 
 ## 🚀 Visión 2030
-Consolidarnos como una **empresa referente** en el ecosistema tecnológico del estado de Chihuahua, manteniendo una cartera de más de **15 clientes activos** a través de soluciones efectivas e innovadoras.
+Somos una **empresa referente** en el ecosistema tecnológico del estado de Chihuahua, manteniendo una cartera de más de **15 clientes activos** a través de soluciones efectivas e innovadoras.
 
 ---
 
