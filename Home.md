@@ -1,4 +1,6 @@
-# 💻 CodeBytes
+<p align="center">
+   # 💻 CodeBytes
+</p>
 
 Bienvenidos a la página oficial de **CodeBytes**. Somos una organización dedicada a la creación de soluciones digitales de alto impacto para el sector tecnológico.
 
