@@ -1,6 +1,4 @@
-<p align="center">
-   # 💻 CodeBytes
-</p>
+# 💻 CodeBytes
 
 Bienvenidos a la página oficial de **CodeBytes**. Somos una organización dedicada a la creación de soluciones digitales de alto impacto para el sector tecnológico.
 
@@ -9,7 +7,9 @@ Bienvenidos a la página oficial de **CodeBytes**. Somos una organización dedic
 </p>
 
 
-## 🎯 Misión
+<p align="center">
+  ## 🎯 Misión
+</p>
 Somos **codeBytes** y ofrecemos soluciones digitales **organizadas, escalables, eficientes y personalizables** a problemas del siglo XXI, dirigidas a empresas con un alto nivel tecnológico.
 
 ## 🚀 Visión 2030
@@ -17,7 +17,9 @@ Somos una **empresa referente** en el ecosistema tecnológico del estado de Chih
 
 ---
 
-## 🛡️ Valores Corporativos
+<p align="center">
+   ## 🛡️ Valores Corporativos
+</p>
 
 Nuestros pilares fundamentales guían cada línea de código que escribimos:
 
