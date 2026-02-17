@@ -26,4 +26,4 @@ Nuestros pilares fundamentales guían cada línea de código que escribimos:
 | **Confiabilidad** | Entregamos productos estables y consistentes que cumplen con lo prometido y funcionan correctamente en todo momento. |
 
 ---
-> *CodeByte: Soluciones escalables para la era digital.*
+> *CodeBytes: Soluciones escalables para la era digital.*
