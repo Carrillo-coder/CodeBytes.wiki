@@ -6,10 +6,7 @@ Bienvenidos a la página oficial de **CodeBytes**. Somos una organización dedic
   <img width="300" height="300" alt="CodeBytesLogo1" src="https://github.com/user-attachments/assets/ab12ce25-9740-478d-9343-5d07d3c202c0" />
 </p>
 
-
-<p align="center">
-  ## 🎯 Misión
-</p>
+## 🎯 Misión
 Somos **codeBytes** y ofrecemos soluciones digitales **organizadas, escalables, eficientes y personalizables** a problemas del siglo XXI, dirigidas a empresas con un alto nivel tecnológico.
 
 ## 🚀 Visión 2030
@@ -17,9 +14,8 @@ Somos una **empresa referente** en el ecosistema tecnológico del estado de Chih
 
 ---
 
-<p align="center">
-   ## 🛡️ Valores Corporativos
-</p>
+## 🛡️ Valores Corporativos
+
 
 Nuestros pilares fundamentales guían cada línea de código que escribimos:
 
