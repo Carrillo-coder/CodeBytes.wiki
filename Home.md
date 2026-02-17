@@ -2,12 +2,13 @@
 
 Bienvenidos a la página oficial de **CodeBytes**. Somos una organización dedicada a la creación de soluciones digitales de alto impacto para el sector tecnológico.
 
-<img width="300" height="300" alt="CodeBytesLogo1" src="https://github.com/user-attachments/assets/ab12ce25-9740-478d-9343-5d07d3c202c0" />
-
+<p align="center">
+  <img width="300" height="300" alt="CodeBytesLogo1" src="https://github.com/user-attachments/assets/ab12ce25-9740-478d-9343-5d07d3c202c0" />
+</p>
 ---
 
 ## 🎯 Misión
-Somos **CodeBytes** y ofrecemos soluciones digitales **organizadas, escalables, eficientes y personalizables** a problemas del siglo XXI, dirigidas a empresas con un alto nivel tecnológico.
+Somos **codeBytes** y ofrecemos soluciones digitales **organizadas, escalables, eficientes y personalizables** a problemas del siglo XXI, dirigidas a empresas con un alto nivel tecnológico.
 
 ## 🚀 Visión 2030
 Somos una **empresa referente** en el ecosistema tecnológico del estado de Chihuahua, manteniendo una cartera de más de **15 clientes activos** a través de soluciones efectivas e innovadoras.
@@ -26,4 +27,4 @@ Nuestros pilares fundamentales guían cada línea de código que escribimos:
 | **Confiabilidad** | Entregamos productos estables y consistentes que cumplen con lo prometido y funcionan correctamente en todo momento. |
 
 ---
-> *CodeBytes: Soluciones escalables para la era digital.*
+> *CodeByte: Soluciones escalables para la era digital.*
